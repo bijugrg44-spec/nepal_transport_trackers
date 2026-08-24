@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Nepal Transport Tracker</title>
+
+  <!-- Leaflet Map -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <div class="logo">🚌 Nepal Transport</div>
+
+    <div class="nav-links">
+      <a href="#map">Live Map</a>
+      <a href="#routes">Routes</a>
+      <a href="#about">About</a>
+    </div>
+  </nav>
+
+
+  <!-- Hero Section -->
+  <section class="hero">
+
+    <h1>Track Public Transportation in Nepal</h1>
+
+    <p>
+      Find buses, explore routes, and track public transportation
+      across Kathmandu Valley.
+    </p>
+
+    <div class="search-box">
+
+      <input
+        type="text"
+        id="from"
+        placeholder="📍 From (e.g. Kalanki)"
+      />
+
+      <input
+        type="text"
+        id="to"
+        placeholder="📍 To (e.g. New Baneshwor)"
+      />
+
+      <button onclick="findRoute()">
+        Find Route
+      </button>
+
+    </div>
+
+    <div id="result"></div>
+
+  </section>
+
+
+  <!-- Statistics -->
+  <section class="stats">
+
+    <div>
+      <h2>25+</h2>
+      <p>Sample Buses</p>
+    </div>
+
+    <div>
+      <h2>50+</h2>
+      <p>Bus Stops</p>
+    </div>
+
+    <div>
+      <h2>Live</h2>
+      <p>Tracking System</p>
+    </div>
+
+  </section>
+
+
+  <!-- Map -->
+  <section id="map-section">
+
+    <h2>🗺️ Live Bus Map</h2>
+
+    <div id="map"></div>
+
+  </section>
+
+
+  <!-- Routes -->
+  <section id="routes">
+
+    <h2>Popular Routes</h2>
+
+    <div class="route-container">
+
+      <div class="route-card">
+        <h3>🚌 Route 1</h3>
+        <p>Kalanki → Ratnapark → Koteshwor</p>
+        <button onclick="showRoute('Route 1')">
+          View Route
+        </button>
+      </div>
+
+      <div class="route-card">
+        <h3>🚌 Route 2</h3>
+        <p>Bhaktapur → Baneshwor → Kalanki</p>
+        <button onclick="showRoute('Route 2')">
+          View Route
+        </button>
+      </div>
+
+      <div class="route-card">
+        <h3>🚌 Route 3</h3>
+        <p>Patan → Ratnapark → Gongabu</p>
+        <button onclick="showRoute('Route 3')">
+          View Route
+        </button>
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- About -->
+  <section id="about">
+
+    <h2>About Nepal Transport Tracker</h2>
+
+    <p>
+      Our goal is to make public transportation easier to use by
+      providing route information, bus locations, and estimated arrival times.
+    </p>
+
+  </section>
+
+
+  <footer>
+    <p>© 2026 Nepal Transport Tracker 🇳🇵</p>
+  </footer>
+
+
+  <!-- Leaflet JavaScript -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
